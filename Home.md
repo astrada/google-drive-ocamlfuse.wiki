@@ -1,3 +1,3 @@
 Welcome to the google-drive-ocamlfuse wiki!
 
-* [Configuration](Configuration)
+* [Configuration](wiki/Configuration)
