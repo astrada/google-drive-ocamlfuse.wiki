@@ -41,3 +41,11 @@ Presentations [export format](https://developers.google.com/google-apps/document
 Spreadsheets [export format](https://developers.google.com/google-apps/documents-list/#valid_formats_for_spreadsheets):
 
     spreadsheet_format=ods
+
+OAuth2 client ID (optional)
+
+    client_id=
+
+OAuth2 client secret (optional)
+
+    client_secret=
