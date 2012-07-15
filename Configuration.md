@@ -34,6 +34,10 @@ Drawings [export format](https://developers.google.com/google-apps/documents-lis
 
     drawing_format=png
 
+Forms [export format](https://developers.google.com/google-apps/documents-list/#valid_formats_for_spreadsheets):
+
+    form_format=ods
+
 Presentations [export format](https://developers.google.com/google-apps/documents-list/#valid_formats_for_presentations):
 
     presentation_format=pdf
@@ -49,3 +53,4 @@ OAuth2 client ID (optional)
 OAuth2 client secret (optional)
 
     client_secret=
+
