@@ -10,9 +10,9 @@ Specifies the interval in seconds between queries to detect server-side changes:
 
     metadata_cache_time=60
 
-Specifies if the filesystem is to be mounted read-only (at this moment, write support is not yet implemented):
+Specifies if the filesystem is to be mounted read-only:
 
-    read_only=true
+    read_only=false
 
 Specifies the umask (i.e. the bitmask of  the  permissions  that  are  not present) mount option:
 
@@ -46,11 +46,18 @@ Spreadsheets [export format](https://developers.google.com/google-apps/documents
 
     spreadsheet_format=ods
 
-OAuth2 client ID (optional)
+OAuth2 client ID (optional):
 
     client_id=
 
-OAuth2 client secret (optional)
+OAuth2 client secret (optional):
 
     client_secret=
+
+Conflict resolution strategy. In case of conflict (update on both sides), if
+we set the `client` value, the application will always update the server
+resource (client side wins). Otherwise, setting `server`, the application will
+always maintain the server version of the resource (server side wins):
+
+    conflict_resolution=server
 
