@@ -6,9 +6,17 @@ I've uploaded 2 binary packages that target the distributions I've installed on 
 
 ### Prerequisites
 
+This project use some C libraries: `curl`, `fuse`, and `sqlite3`. If you are using a .deb based distribution, you can install the libraries with this command:
+
+        $ sudo apt-get install libcurl3-gnutls libfuse2 libsqlite3-0
+
 ### Ubuntu 12.04 64-bit
 
+Download package https://forge.ocamlcore.org/frs/download.php/1077/google-drive-ocamlfuse-0.3-bin-ubuntu12.04-64bit.tar.gz
+
 ### Ubuntu 12.10 32-bit
+
+Download package https://forge.ocamlcore.org/frs/download.php/1078/google-drive-ocamlfuse-0.3-bin-ubuntu12.10-32bit.tar.gz
 
 ## Installing from source
 
@@ -16,8 +24,8 @@ If you are using a different distribution or you want to build the package from 
 
 ### Installing with OPAM
 
-1. Install `OPAM` (http://opam.ocamlpro.com/doc/Quick_Install.html). Note that on Ubuntu 12.10 I've had to install `m4` to compile OPAM from source
-2. This project use some C libraries: `curl`, `fuse`, and `sqlite3`. These dependencies are not managed by OPAM, so you have to install them in order to compile. If you are using a .deb based distribution, you can install the libraries with this command:
+1. Install `OPAM` (http://opam.ocamlpro.com/doc/Quick_Install.html). Note that on Ubuntu 12.10 I also had to install `m4`
+2. Install the C libraries: `curl`, `fuse`, and `sqlite3`. These dependencies are not managed by OPAM, so you have to install them in order to compile the executable. If you are using a .deb based distribution, you can install the libraries with this command:
 
         $ sudo apt-get install libcurl4-gnutls-dev libfuse-dev libsqlite3-dev
 
