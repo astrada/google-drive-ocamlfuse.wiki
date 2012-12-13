@@ -12,7 +12,7 @@ I've uploaded 2 binary packages that target the distributions I've installed on 
 
 ## Installing from source
 
-If you are using a different distribution or you want to build the package from source, you may want to use one of the supported OCaml package managers: OPAM or odb.
+If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager).
 
 ### Installing with OPAM
 
@@ -28,14 +28,3 @@ If you are using a different distribution or you want to build the package from 
 4. Install `google-drive-ocamlfuse`
 
         $ opam install google-drive-ocamlfuse
-
-### Installing with odb
-
-1. Install `odb` (https://github.com/thelema/odb/blob/master/README.md)
-2. Install the C library dependencies. If you are using a .deb based distribution, you can install the libraries with this command:
-
-        $ sudo apt-get install libcurl4-gnutls-dev libfuse-dev libsqlite3-dev camlidl
-
-3. Install `google-drive-ocamlfuse`
-
-        $ ocaml odb.ml --unstable google-drive-ocamlfuse
