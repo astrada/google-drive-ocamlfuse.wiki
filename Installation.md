@@ -6,7 +6,7 @@ I've uploaded 2 binary packages that target the distributions I've installed on 
 
 ### Prerequisites
 
-This project use some C libraries: `curl`, `fuse`, and `sqlite3`. If you are using a .deb based distribution, you can install the libraries with this command:
+This project uses these C libraries: `curl`, `fuse`, and `sqlite3`. If you are using a .deb based distribution, you can install the libraries with this command:
 
         $ sudo apt-get install libcurl3-gnutls libfuse2 libsqlite3-0
 
