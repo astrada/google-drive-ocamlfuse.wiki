@@ -12,11 +12,11 @@ This project use some C libraries: `curl`, `fuse`, and `sqlite3`. If you are usi
 
 ### Ubuntu 12.04 64-bit
 
-Download package https://forge.ocamlcore.org/frs/download.php/1077/google-drive-ocamlfuse-0.3-bin-ubuntu12.04-64bit.tar.gz
+Download package https://forge.ocamlcore.org/frs/download.php/1087/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.04-64bit.tar.gz
 
 ### Ubuntu 12.10 32-bit
 
-Download package https://forge.ocamlcore.org/frs/download.php/1078/google-drive-ocamlfuse-0.3-bin-ubuntu12.10-32bit.tar.gz
+Download package https://forge.ocamlcore.org/frs/download.php/1088/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.10-32bit.tar.gz
 
 ## Installing from source
 
