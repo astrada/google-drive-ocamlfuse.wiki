@@ -28,7 +28,7 @@ If you are using a different distribution or you want to build the package from 
 
 ### Installing with OPAM
 
-1. Install `OPAM` (http://opam.ocamlpro.com/doc/Quick_Install.html). Note that on Ubuntu 12.10 I also had to install `m4`
+1. Install `OPAM` (http://opam.ocamlpro.com/doc/Quick_Install.html). Note that to I also had to install `m4` (it is needed to compile `findlib`)
 2. Install the C libraries: `curl`, `fuse`, and `sqlite3`. These dependencies are not managed by OPAM, so you have to install them in order to compile the executable. If you are using a .deb based distribution, you can install the libraries with this command:
 
         $ sudo apt-get install libcurl4-gnutls-dev libfuse-dev libsqlite3-dev
