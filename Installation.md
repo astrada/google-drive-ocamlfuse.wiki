@@ -16,11 +16,11 @@ Download package https://forge.ocamlcore.org/frs/download.php/1087/google-drive-
 
 ### Ubuntu 12.10 32-bit
 
-Download package https://forge.ocamlcore.org/frs/download.php/1088/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.10-32bit.tar.gz
+Download package https://forge.ocamlcore.org/frs/download.php/1164/google-drive-ocamlfuse-0.3.2-bin-ubuntu12.10-32bit.tar.gz
 
 ### Ubuntu 12.10 64-bit
 
-Download package https://forge.ocamlcore.org/frs/download.php/1092/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.10-64bit.tar.gz
+Download package https://forge.ocamlcore.org/frs/download.php/1163/google-drive-ocamlfuse-0.3.2-bin-ubuntu12.10-64bit.tar.gz
 
 ## Installing from source
 
