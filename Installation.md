@@ -2,13 +2,17 @@ Here you can find instructions on how to install `google-drive-ocamlfuse`. You c
 
 ## Installing the binaries
 
-I've uploaded some binary packages that target the distributions I've installed on my machine: Ubuntu 12.04 64-bit (VirtualBox image), Ubuntu 12.10 32-bit (VirtualBox image), Ubuntu 12.10 64-bit, and Ubuntu 13.04 64-bit.
+I've uploaded some binary packages that target the distributions I've installed on my machine: Ubuntu 12.04 32-bit (VirtualBox image),  Ubuntu 12.04 64-bit (VirtualBox image), Ubuntu 12.10 32-bit (VirtualBox image), Ubuntu 12.10 64-bit, and Ubuntu 13.04 64-bit.
 
 ### Prerequisites
 
 This project uses these C libraries: `curl`, `fuse`, and `sqlite3`. If you are using a .deb based distribution, you can install the libraries with this command:
 
         $ sudo apt-get install libcurl3-gnutls libfuse2 libsqlite3-0
+
+### Ubuntu 12.04 32-bit
+
+Version 0.4: https://forge.ocamlcore.org/frs/download.php/1244/google-drive-ocamlfuse-0.4-bin-ubuntu12.04-32bit.tar.gz
 
 ### Ubuntu 12.04 64-bit
 
