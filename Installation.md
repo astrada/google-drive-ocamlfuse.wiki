@@ -1,5 +1,13 @@
 Here you can find instructions on how to install `google-drive-ocamlfuse`. You can choose one of the following methods.
 
+## PPA repository
+
+I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded the .deb packages for Ubuntu 13.04 (Raring Ringtails). To install the software using this method, run the following commands:
+
+        $ sudo add-apt-repository ppa:alessandro-strada/ppa
+        $ sudo apt-get update
+        $ sudo apt-get install google-drive-ocamlfuse
+
 ## Installing the binaries
 
 I've uploaded some binary packages that target the distributions I've installed on my machine.
@@ -18,7 +26,7 @@ Version 0.4: https://forge.ocamlcore.org/frs/download.php/1244/google-drive-ocam
 
 Version 0.4: https://forge.ocamlcore.org/frs/download.php/1240/google-drive-ocamlfuse-0.4-bin-ubuntu12.04-64bit.tar.gz  
 
-Version 0.3.1: https://forge.ocamlcore.org/frs/download.php/1087/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.04-64bit.tar.gz  
+Version 0.3.1: https://forge.ocamlcore.org/frs/download.php/1087/google-drive-ocamlfuse-0.3.1-bin-ubuntu12.04-64bit.tar.gz
 
 ### Ubuntu 12.10 32-bit
 
