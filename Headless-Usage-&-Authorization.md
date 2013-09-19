@@ -55,6 +55,8 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
         mkdir /my_mnt_dir
         google-drive-ocamlfuse -label me /my_mnt_dir
 
+1. Finally, to unmount, elsewhere in the instructions it says to use `fusermount -u mountpoint`.  That did not work for me for some reason, but `umount mountpoint` did.
+
 Troubleshooting
 ---------------
 
@@ -72,7 +74,4 @@ I then ran the same command above, with the addition of the -debug parameter, an
 		Cannot retrieve auth tokens.
 		Failure("OAuth2 error: invalid_grant (HTTP response code: 400)")
 
-This is where I got stuck but Alessandro helped me right away.  The problem was that my authorization token had expired. I don't know what the timeout period is, but I just went back to the google page, got a new authorization token, and then it worked like a charm.
-
-1. Finally, to unmount, elsewhere in the instructions it says to use `fusermount -u mountpoint` but that did not work for me for some reason, but `umount mountpoint` did.
- 
+This is where I got stuck but Alessandro helped me right away.  The problem was that my authorization token had expired. I don't know what the timeout period is, but I just went back to the google page, got a new authorization token, pasted into the `config` file, and then it worked like a charm. 
