@@ -59,10 +59,10 @@ Troubleshooting
 
 When I first tried to mount my drive, I got an error message:
 
-```
-Cannot retrieve auth tokens.
-Failure("OAuth2 error: invalid_grant (HTTP response code: 400)")
-```
+
+        Cannot retrieve auth tokens.
+        Failure("OAuth2 error: invalid_grant (HTTP response code: 400)")
+
 
 I then ran the same command above, with the addition of the -debug parameter, and still got an error:
 
