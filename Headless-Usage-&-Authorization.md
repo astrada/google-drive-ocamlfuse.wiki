@@ -10,9 +10,25 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
 1. Install normally as per the [[Installation]] page
 1. In the computer with the web browser, create an OAuth2 application and credentials.
    These steps are similar to those described in the "Alternate Authorization Mode" section in [[Authorization]], 
-   a. Create a project: https://code.google.com/apis/console/   
-   b. Select services, Click on  : https://code.google.com/apis/console/?pli=1#:services
-Chose service "Drive API"     
+   1. Create a project: https://code.google.com/apis/console/   
+   1. Select services:  https://code.google.com/apis/console/?pli=1#:services
+      Choose service "Drive API"
+   1. Click on "API Access" in the left hand pane.
+   1. Click on the button "Create an OAuth 2.0 Client ID …"
+       1. Choose any product name, e.g "My OCAMLDrive".   Leave the rest of the fields blank
+       1. Next pg:  Client ID Settings:  
+            Application Type:  "Installed Application"
+            Installed Application Type:  "Other"
+       1. Click "Create Client ID"
+
+   You will get a Client ID, a Client Secret, and a Redirect URIs.  The latter should be  "urn:ietf:wg:oauth:2.0:oob".   I also had another Redirect URI,"http://localhost", which I ignored.
+
+Note also on this page a button for "Reset client secret…", which you shouldn't need to use, but I ended up using because I took too long to do these steps and the authorization code timed out.
+
+
+
+
+   has button "Create an OAuth 2.0 Client ID …"
 
 1. Authorization
    The first time, run `google-drive-ocamlfuse` without parameters or with the `-label` parameter.
