@@ -71,4 +71,4 @@ I then ran the same command above, with the addition of the -debug parameter, an
 		Cannot retrieve auth tokens.
 		Failure("OAuth2 error: invalid_grant (HTTP response code: 400)")
 
-This is where I got stuck but Alessandro helped me right away.  The problem was that my authorization token had expired. I don't know what the timeout period is, but I just went back to the google page, got a new authorization token, pasted into the `config` file, and then it worked like a charm. 
+This is where I got stuck but Alessandro helped me right away.  The problem was that my verification code had expired. I don't know what the timeout period is, but I just went back to the google page mentioned above, clicked on "Reset client secret…", which gave me a new secret id and secret, re-ran the auth page to get a new verification code, pasted  the new values into the `config` file, and then it worked like a charm. 
