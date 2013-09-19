@@ -37,9 +37,9 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
 
 1. Copy the URL in the last line and use it in the browser of your other computer.
 
-    You will get a dialog asking for authorization, and it will then respond with the authorization code, which you will paste into the config file in the next step.
+    You will get a dialog asking for authorization, and it will then respond with the verification code, which you will paste into the config file in the next step.
  
-1. Now back on your headless computer, add your Client ID, secret, and auth code, to the following three lines in the `~/.gdfuse/label/config` file:
+1. Now back on your headless computer, add your Client ID, secret, and verification code, to the following three lines in the `~/.gdfuse/label/config` file:
 ```
     verification_code=
     client_id=
