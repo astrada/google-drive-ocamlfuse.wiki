@@ -8,6 +8,12 @@ I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive
         $ sudo apt-get update
         $ sudo apt-get install google-drive-ocamlfuse
 
+## Archlinux
+
+`google-drive-ocamlfuse` is available in the [AUR](https://aur.archlinux.org/packages/google-drive-ocamlfuse/) (thanks to [mlq](http://pwmt.org/) for uploading the package). To install it, run:
+
+        $ yaourt -S google-drive-ocamlfuse
+
 ## Installing from source
 
 If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager).
