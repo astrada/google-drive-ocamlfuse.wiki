@@ -16,7 +16,7 @@ I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive
 
 ## Installing from source
 
-If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager).
+If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager). If you are on a Debian Jessie, check out these instructions (contributed by Martin Gallant): [[How to install from source on Debian Jessie]].
 
 ### Installing with OPAM
 
