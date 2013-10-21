@@ -6,3 +6,4 @@ Welcome to the google-drive-ocamlfuse wiki!
 * [[Configuration]]
 * [[Troubleshooting]]
 * [[Headless Usage & Authorization]]
+* [[Automounting]]
