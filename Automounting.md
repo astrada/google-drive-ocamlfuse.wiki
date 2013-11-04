@@ -22,8 +22,12 @@ exit 0
 
     gdfuse#default  /mnt/gdrive     fuse    uid=1000,gid=1000     0       0
 
-Modify the uid and gid of your user, if they are different from 1000.
+If `uid` and `gid` of your user are different from 1000, modify the above line accordingly.
 
 And then you can use `mount` to mount your Google Drive:
 
     $ sudo mount /mnt/gdrive
+
+If you have another account you can mount it specifying the label after the `#` character. E.g.:
+
+    gdfuse#account2  /mnt/gdrive2     fuse    uid=1000,gid=1000     0       0
