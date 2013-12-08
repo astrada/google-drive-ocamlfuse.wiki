@@ -79,3 +79,7 @@ Specifies whether to display file extensions for Google Docs:
 Specifies the maximum cache size in MB:
 
     max_cache_size_mb=512
+
+Specifies whether overwriting a file generates a new revision:
+
+    new_revision = true
