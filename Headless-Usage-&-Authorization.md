@@ -20,10 +20,12 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
 
 1. Authorization: Back in your headless server, run `google-drive-ocamlfuse` for the first time. I used labels (in this document, I use the label "me") because I plan on using multiple accounts. However you can also run it without the `-label` parameter and it will use a default name for the label called "default". You will need the Client ID and secret you got from google above.
 
-          $ google-drive-ocamlfuse -label me -id ##yourClientID##.apps.googleusercontent.com -secret ###yoursecret##### 
+          $ PATH= google-drive-ocamlfuse -label me -id ##yourClientID##.apps.googleusercontent.com -secret ###yoursecret##### 
 
     Note:
     * the arguments are -id and -secret.  Elsewhere in the documentation outdated arguments are mentioned.
+    * `PATH=` is used to force the error below (to avoid calling an xdg-open that's configured to open a
+      textual browser)
 
     This command will create the default application directory (`~/.gdfuse/me/`), containing the configuration file `config` (see the [[Configuration]] page). And it will try to start a web browser to obtain authorization.  Since there is no web browser present, you will get an error such as:
 
