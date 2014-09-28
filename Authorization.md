@@ -31,7 +31,7 @@ the application, that doesn't involve external services. If you have your own
 OAuth2 client ID and client secret, you may pass them on the command line (the
 first time you issue the application), e.g.:
 
-    $ google-drive-ocamlfuse -client_id 12345678.apps.googleusercontent.com -client_secret abcde12345
+    $ google-drive-ocamlfuse -id 12345678.apps.googleusercontent.com -secret abcde12345
 
 This way, the application will use your credentials, and will not connect to
 the GAE service. A browser will be started pointing to an authorization page,
