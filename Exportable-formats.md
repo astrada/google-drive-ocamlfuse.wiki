@@ -25,4 +25,4 @@
 * `pdf`: Portable Document Format
 * `pptx` or `ppt`: Powerpoint Format
 
-See also [Drive Drive API documentation](https://developers.google.com/drive/web/manage-downloads).
+See also [Drive API documentation](https://developers.google.com/drive/web/manage-downloads).
