@@ -2,7 +2,7 @@ Here you can find instructions on how to install `google-drive-ocamlfuse`. You c
 
 ## PPA repository
 
-I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded the .deb packages for Ubuntu 12.04, 14.04, and 14.10 (i386 and amd64). To install the software using this method, run the following commands:
+I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 12.04, 14.04, and 14.10 (i386 and amd64). To install the software using this method, run the following commands:
 
         $ sudo add-apt-repository ppa:alessandro-strada/ppa
         $ sudo apt-get update
