@@ -25,10 +25,14 @@ If you are using a different distribution or you want to build the package from 
 
         $ sudo apt-get install m4 libcurl4-gnutls-dev libfuse-dev libsqlite3-dev
 
-3. Update OPAM
+3. Starting OPAM
+
+        $ opam init
+
+4. Update OPAM
 
         $ opam update
 
-4. Install `google-drive-ocamlfuse`
+5. Install `google-drive-ocamlfuse`
 
         $ opam install google-drive-ocamlfuse
