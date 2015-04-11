@@ -104,7 +104,7 @@ Specifies the threshold (in megabytes) to detect large files:
 
     large_file_threshold_mb=16
 
-Force export of Google Docs in the format specified above. Used as a workaround for [this bug](https://code.google.com/a/google.com/p/apps-api-issues/issues/detail?id=3713):
+Force export of Google Docs in the format specified above. Introduced as a workaround for [this bug](https://code.google.com/a/google.com/p/apps-api-issues/issues/detail?id=3713):
 
     force_docs_export=true
 
@@ -112,7 +112,7 @@ Force export of Google Docs in the format specified above. Used as a workaround 
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
 
-If you don't want to export a specific kind of docs, just remove the format portion. For example, if you have this line in your `config` file
+If you don't want to export a specific kind of docs, just remove the format portion. For example, if you have this line in your `config` file:
 
     drawing_format=
 
