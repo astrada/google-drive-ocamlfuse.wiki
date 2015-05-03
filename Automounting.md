@@ -34,7 +34,7 @@ If you have another account you can mount it specifying the label after the `#` 
 
 ## Mount using pam_mount
 
-First go through the auithorization process. Install the package `libpam-mount` or its equivalent. Edit the file `/etc/security/pam_mount.conf.xml` and uncomment the following line:
+First go through the authorization process. Install the package `libpam-mount` or its equivalent. Edit the file `/etc/security/pam_mount.conf.xml` and uncomment the following line:
     <luserconf name=".pam_mount.conf.xml" />
 
 Create the file `.pam_mount.conf.xml` in your home directory with the following line in the Volume definitions stanza:
@@ -44,3 +44,11 @@ Create the Bash script `gdfuse` in `/usr/local/bin/` with the following content:
     #!/bin/bash
     
     google-drive-ocamlfuse -label $1 $*
+
+And make it executable:
+    sudo chmod +x /usr/local/bin/gdfuse
+
+Create a directory `GoogleDrive` in the root of your home directory:
+    mkdir ~/GoogleDrive
+
+Now log out and back in again and your Google Drive should be mounted on `~/GoogleDrive`.
