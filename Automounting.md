@@ -34,15 +34,15 @@ If you have another account you can mount it specifying the label after the `#` 
 
 ## Mount using pam_mount
 
-First go through the authorization process. Install the package `libpam-mount` or its equivalent. Edit the file `/etc/security/pam_mount.conf.xml` and uncomment the following line:
+First go through the authorization process. Install the package `libpam-mount` or its equivalent. Edit the file `/etc/security/pam_mount.conf.xml` and uncomment the following line (as root):
 
     <luserconf name=".pam_mount.conf.xml" />
 
-Create the file `.pam_mount.conf.xml` in your home directory with the following line in the Volume definitions stanza:
+Create a file `.pam_mount.conf.xml` in your home directory with the following line in the `Volume definitions` stanza:
 
     <volume fstype="fuse" path="gdfuse#default" mountpoint="~/GoogleDrive" options="nosuid,nodev" />
 
-Create the Bash script `gdfuse` in `/usr/local/bin/` with the following content:
+Create a shell script `gdfuse` in `/usr/local/bin/` (as root) with the following content:
 
     #!/bin/bash
     
