@@ -30,25 +30,49 @@ Text document [[export format|Exportable-formats#valid-download-formats-for-text
 
     document_format=odt
 
+If `document_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    document_icon=
+
 Drawings [[export format|Exportable-formats#valid-download-formats-for-drawings]]:
 
     drawing_format=png
+
+If `drawing_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    drawing_icon=
 
 Forms [[export format|Exportable-formats#valid-formats-for-spreadsheets]]:
 
     form_format=ods
 
+If `form_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    form_icon=
+
 Presentations [[export format|Exportable-formats#valid-formats-for-presentations]]:
 
     presentation_format=pdf
+
+If `presentation_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    presentation_icon=
 
 Spreadsheets [[export format|Exportable-formats#valid-formats-for-spreadsheets]]:
 
     spreadsheet_format=ods
 
+If `spreadsheet_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    spreadsheet_icon=
+
 Maps export format (the only valid format is `desktop`):
 
     map_format=desktop
+
+If `map_format=desktop`, specifies the icon of the desktop link (default is no icon):
+
+    map_icon=
 
 OAuth2 client ID (optional):
 
