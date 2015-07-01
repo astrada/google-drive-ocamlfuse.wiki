@@ -20,7 +20,7 @@ If you are using a different distribution or you want to build the package from 
 
 ### Installing with OPAM
 
-1. Install `OPAM` (http://opam.ocaml.org/doc/Quick_Install.html)
+1. Install `OPAM` (http://opam.ocaml.org/doc/Install.html)
 2. Install the C tools and libraries: `m4`, `curl`, `fuse`, and `sqlite3`. These dependencies are not managed by OPAM, so you have to install them in order to compile the executable. If you are using a .deb based distribution, you can install the libraries with this command:
 
         $ sudo apt-get install m4 libcurl4-gnutls-dev libfuse-dev libsqlite3-dev
