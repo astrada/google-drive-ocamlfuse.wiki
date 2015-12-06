@@ -132,6 +132,14 @@ Force export of Google Docs in the format specified above. Introduced as a worka
 
     force_docs_export=true
 
+Specifies whether to upload files in new threads (**WARNING**: this flag is EXPERIMENTAL. Use at your own risk):
+
+    async_upload=false
+
+Specifies connection timeout in milliseconds:
+
+    connect_timeout_ms=5000
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
