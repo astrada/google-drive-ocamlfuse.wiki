@@ -20,7 +20,7 @@ Specifies the umask (i.e. the bitmask of  the  permissions  that  are  not prese
 
 Specifies the Sqlite3 busy handler timeout in milliseconds:
 
-    sqlite3_busy_timeout=500
+    sqlite3_busy_timeout=5000
 
 Specifies whether to download Google Docs (these files are read-only, even if `read_only=false`):
 
@@ -132,13 +132,26 @@ Force export of Google Docs in the format specified above. Introduced as a worka
 
     force_docs_export=true
 
-Specifies whether to upload files in new threads (**WARNING**: this flag is EXPERIMENTAL. Use at your own risk):
+Specifies whether to upload files in new threads (**WARNING**: this flag is EXPERIMENTAL. Use at your own risk. Automatically turned off if `-m` is specified on the command line):
 
     async_upload=false
 
 Specifies connection timeout in milliseconds:
 
     connect_timeout_ms=5000
+
+Specifies maximum download speed per connection in bytes/second (`0` = unlimited):
+
+  max_download_speed = 0
+
+Specifies maximum upload speed per connection in bytes/second (`0` = unlimited):
+
+  max_upload_speed = 0
+
+Specifies when a transfer is too slow. If speed (in bytes/second) is under `low_speed_limit` for `low_speed_time` (in seconds), the file transfer will be terminated (`0` = don't check):
+
+  low_speed_limit = 0
+  low_speed_time = 0
 
 ### Document export formats
 
