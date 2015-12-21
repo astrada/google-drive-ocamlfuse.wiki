@@ -142,16 +142,16 @@ Specifies connection timeout in milliseconds:
 
 Specifies maximum download speed per connection in bytes/second (`0` = unlimited):
 
-  max_download_speed = 0
+    max_download_speed = 0
 
 Specifies maximum upload speed per connection in bytes/second (`0` = unlimited):
 
-  max_upload_speed = 0
+    max_upload_speed = 0
 
 Specifies when a transfer is too slow. If speed (in bytes/second) is under `low_speed_limit` for `low_speed_time` (in seconds), the file transfer will be terminated (`0` = don't check):
 
-  low_speed_limit = 0
-  low_speed_time = 0
+    low_speed_limit = 0
+    low_speed_time = 0
 
 ### Document export formats
 
