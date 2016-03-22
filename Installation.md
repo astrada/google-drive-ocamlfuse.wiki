@@ -23,7 +23,7 @@ If you are using a different distribution or you want to build the package from 
 1. Install `OPAM` (http://opam.ocaml.org/doc/Install.html)
 2. Install the C tools and libraries: `m4`, `curl`, `fuse`, and `sqlite3`. These dependencies are not managed by OPAM, so you have to install them in order to compile the executable. If you are using a .deb based distribution, you can install the libraries with this command:
 
-        $ sudo apt-get install m4 libcurl4-gnutls-dev libfuse-dev libsqlite3-dev zlib1g-dev
+        $ sudo apt-get install m4 libcurl4-gnutls-dev libfuse-dev libsqlite3-dev zlib1g-dev libncurses5-dev
 
 3. Starting OPAM
 
@@ -36,3 +36,16 @@ If you are using a different distribution or you want to build the package from 
 5. Install `google-drive-ocamlfuse`
 
         $ opam install google-drive-ocamlfuse
+
+### Installing with OPAM on AWS Linux
+
+Contributed by [ngr](https://github.com/ngr).
+
+    # Connect CentOS repository. It will work for Amazon-Linux.
+    sudo wget http://download.opensuse.org/repositories/home:ocaml/CentOS_7/home:ocaml.repo -P /etc/yum.repos.d/
+
+    # Install Ocaml and required dependencies.
+    yum install opam ocaml gcc gcc-c++ m4 make ocamldoc sqlite-devel libcurl-devel fuse-devel zlib-devel ocaml-camlp4-devel ncurses-devel
+
+    opam init
+    opam install google-drive-ocamlfuse
