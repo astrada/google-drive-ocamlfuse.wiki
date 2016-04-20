@@ -57,3 +57,11 @@ Create a directory `GoogleDrive` in the root of your home directory:
     $ mkdir ~/GoogleDrive
 
 Now log out and back in again and your Google Drive should be mounted on `~/GoogleDrive`.
+
+## Mount from login scripts
+
+By inserting the following line into ~/.profile the shell will test wether something has already been mounted on your target mountpoint, and if not, will execute the mount.
+
+    $ mount | grep '/home/meersjo/GoogleDrive' >/dev/null || /usr/bin/google-drive-ocamlfuse '/home/meersjo/GoogleDrive'
+
+Full path specification is required in the grep part. The mount part would probably work with the ~/ shorthand.
