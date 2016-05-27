@@ -16,7 +16,7 @@ exit 0
 3) Create a mountpoint (e.g. `/mnt/gdrive`) and give ownership to `$USERNAME`:
 
     $ sudo mkdir /mnt/gdrive
-    $ sudo chown $USERNAME.$USERNAME /mnt/gdrive
+    $ sudo chown $USERNAME:$USERNAME /mnt/gdrive
 
 4) Edit `/etc/fstab` adding a line like this:
 
