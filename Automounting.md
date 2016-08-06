@@ -13,10 +13,9 @@ exit 0
 
     $ sudo chmod +x /usr/bin/gdfuse
 
-3) Create a mountpoint (e.g. `~/gdrive`) and give ownership to `$USERNAME`:
+3) Create a mountpoint (e.g. `~/gdrive`):
 
-    $ sudo mkdir ~/gdrive
-    $ sudo chown $USERNAME:$USERNAME ~/gdrive
+    $ mkdir ~/gdrive
 
 4) Edit `/etc/fstab` adding a line like this. Be sure to replace `$USERNAME` with your actual username.
 
