@@ -2,9 +2,17 @@ Here you can find instructions on how to install `google-drive-ocamlfuse`. You c
 
 ## PPA repository
 
-I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 12.04, 14.04, 14.10, 15.04, 15.10 and 16.04 (i386 and amd64). To install the software using this method, run the following commands:
+I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 14.04, 16.04, and 16.10 (i386, amd64, and armhf). To install the software using this method, run the following commands:
 
         $ sudo add-apt-repository ppa:alessandro-strada/ppa
+        $ sudo apt-get update
+        $ sudo apt-get install google-drive-ocamlfuse
+
+## PPA repository (beta versions)
+
+This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/google-drive-ocamlfuse-beta) hosts versions from [beta branch](https://github.com/astrada/google-drive-ocamlfuse/tree/beta). These are experimental versions, to test new functionalities. If you want to install them, run the following commands:
+
+        $ sudo add-apt-repository ppa:alessandro-strada/google-drive-ocamlfuse-beta
         $ sudo apt-get update
         $ sudo apt-get install google-drive-ocamlfuse
 
