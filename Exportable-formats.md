@@ -14,7 +14,7 @@
 * `csv`: Comma Separated Values file
 * `ods`: ODS (Open Document Spreadsheet)
 * `pdf`: PDF (Portable Document Format)
-* `tvs`: Tab-separated Values file
+* `tsv`: Tab-separated Values file
 * `xlsx` or `xls`: XLSX (Microsoft Excel)
 * `zip`: ZIP Compressed Archive
 
