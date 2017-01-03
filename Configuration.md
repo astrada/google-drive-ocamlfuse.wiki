@@ -2,7 +2,9 @@ The configuration file is saved in `~/.gdfuse/default/config` (or `~/.gdfuse/lab
 
 ### Content
 
-Specifies if debug mode is turned on: if `true`, logs every curl request to `~/.gdfuse/default/curl.log`:
+Shows if debug mode is turned on: if `true`, logs every curl request to `~/.gdfuse/default/curl.log`.
+
+Please note that this variable has only an informational value: changing it has no effect since the debug mode can only be enabled via the command line `-debug` option (see [[Troubleshooting]] for details):
 
     debug=false
 
@@ -125,7 +127,7 @@ Specifies whether files removed from trash folder are permanently deleted (**WAR
 
     delete_forever_in_trash_folder=false
 
-Specifies whether to directly stream large files (so that are no more cached):
+Specifies whether to directly stream large files, so that are no more cached (please note that this does not affect file uploading):
 
     stream_large_files=false
 
