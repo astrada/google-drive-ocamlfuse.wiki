@@ -2,12 +2,6 @@ The configuration file is saved in `~/.gdfuse/default/config` (or `~/.gdfuse/lab
 
 ### Content
 
-Shows if debug mode is turned on: if `true`, logs every curl request to `~/.gdfuse/default/curl.log`.
-
-Please note that this variable has only an informational value: changing it has no effect since the debug mode can only be enabled via the command line `-debug` option (see [[Troubleshooting]] for details):
-
-    debug=false
-
 Specifies the interval in seconds between queries to detect server-side changes:
 
     metadata_cache_time=60
