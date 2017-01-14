@@ -11,7 +11,7 @@ If you have problems, you can turn on debug logging:
 
 In `~/.gdfuse/default` you can find `curl.log` that will track every request
 to the Google Drive API, and `gdfuse.log` that will log FUSE operations and
-cache management. The `debug` variable in che config file should change accordingly.
+cache management.
 
 Please note that the `-debug` option change che process behaviour by keeping it in foreground mode (so it's easier to see if the process is still active or if it stops abruptly).
 
