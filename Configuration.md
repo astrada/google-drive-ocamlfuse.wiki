@@ -160,7 +160,7 @@ Specifies maximum number of retries after an error occurred (during a Drive API 
 
 Specifies the maximum size in bytes of an upload chunk:
 
-    max_upload_chunk_size=1073741824 (* 1TB for 64-bit machines *)
+    max_upload_chunk_size=1099511627776 (* 1TB for 64-bit machines *)
     max_upload_chunk_size=805306368 (* 768MB for 32-bit machines *)
 
 Specifies the minimum size of download buffers (used only if `stream_large_files=true`):
@@ -174,6 +174,14 @@ Specifies the maximum memory occupation of read-ahead buffers, before it starts 
 Specifies how many blocks (of `memory_buffer_size` bytes) to download in parallel (used only if `stream_large_files=true`):
 
     read_ahead_buffers=3
+
+When set to `true`, creates a new directory `/lost+found` where you can access unorganized files (those you can get filtering with `is:unorganized owner:me` in the web interface):
+
+    lost_and_found=false
+
+When set to `true`, creates a new directory `/.shared` where you can access all files that are shared with you (those you can get in the `Shared with me` section of the web interface):
+
+    shared_with_me=false
 
 ### Document export formats
 
