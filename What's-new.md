@@ -9,7 +9,7 @@
 
 * Multi-threading is now enabled by default.
 * Permissions and ownership are persisted: Unix file mode, uid&gid are saved to Drive's appProperties.
-* Soft links (but not hard links) are supported: Unix file type is saved to Drive's appProperties too, so you can keep soft links, sockets, FIFOs, devices, etc. (Note that hard links are still not supported.)
+* Soft links (but not hard links) are supported: Unix file type is saved to Drive's appProperties too, so you can keep soft links, sockets, FIFOs, devices, etc. Note that if the linked file is outside of Google Drive it will not be uploaded, because a symbolic link is just a placeholder that stores the path to the linked file. (Note also that hard links are still not supported.)
 * xattrs are supported: xattrs are saved to appProperties too, but due to some limitations of Drive's appProperties, you cannot have more than about 25 extended attributes per file and the concatenation of attribute's name and value cannot exceed about 125 bytes.
 * Streaming is optimized using large blocks (to get around the 128KB FUSE limit) and read-ahead buffers
 * Conflicting name handling changed: duplicates name get a suffix based on Drive API file ID (so they are more reproducible than a sequential number)
