@@ -32,20 +32,20 @@ If you are using a different distribution or you want to build the package from 
 
 1. Start OPAM
 
-    opam init
+        opam init
 
 1. Update OPAM
 
-    opam update
+        opam update
 
 1. Install the external dependencies:
 
-    opam install depext
-    opam depext google-drive-ocamlfuse
+        opam install depext
+        opam depext google-drive-ocamlfuse
 
 1. Install `google-drive-ocamlfuse`
 
-    opam install google-drive-ocamlfuse
+        opam install google-drive-ocamlfuse
 
 ### Installing with OPAM on AWS Linux
 
@@ -58,6 +58,7 @@ Contributed by [ngr](https://github.com/ngr).
     sudo yum install opam ocaml gcc gcc-c++ m4 make ocamldoc ocaml-camlp4-devel ncurses-devel
 
     opam init
+    opam update
     opam install depext
     opam depext google-drive-ocamlfuse
     opam install google-drive-ocamlfuse
