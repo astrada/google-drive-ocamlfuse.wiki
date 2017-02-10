@@ -181,7 +181,7 @@ When set to `true`, creates a new directory `/lost+found` where you can access u
 
     lost_and_found=false
 
-When set to `true`, creates a new directory `/.shared` where you can access all files that are shared with you (those you can get in the `Shared with me` section of the web interface):
+When set to `true`, creates a new read-only directory `/.shared` where you can access all files that are shared with you (those you can get in the `Shared with me` section of the web interface):
 
     shared_with_me=false
 
