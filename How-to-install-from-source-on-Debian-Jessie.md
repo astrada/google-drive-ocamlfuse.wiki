@@ -18,7 +18,7 @@ Debian has a special user group to allow fuse access. Log out, and log back in a
 
 I think this is a bug in Jessie, as this was already done in all my other Debian boxes:
 
-    sudo chown root.fuser /dev/fuse
+    sudo chown root.fuse /dev/fuse
     sudo chmod 660 /dev/fuse
 
 Get the packages installed. I used the default on all installer prompts:
