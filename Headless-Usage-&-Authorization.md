@@ -29,14 +29,6 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
 
           Please enter the verification code: 
 
-1. Now back on your headless computer, add your Client ID, secret, and verification code, to the following three lines in the `~/.gdfuse/label/config` file:
-
-        verification_code=
-        client_id=
-        client_secret=
-
-    You may want to edit other lines in the config file as per [[Configuration]].
-
 1. That's it. You should be ready to mount.
 
         mkdir /my_mnt_dir
