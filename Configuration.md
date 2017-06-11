@@ -201,6 +201,10 @@ Path of the directory containing log files (if blank uses the default):
 
     log_directory=
 
+[Since 0.6.20] Specifies a Google Drive folder to use as root, if you don't want to expose your entire drive from your mountpoint. You can use a folder id or a full remote path:
+
+    root_folder=
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
