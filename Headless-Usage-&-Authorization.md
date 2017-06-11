@@ -5,8 +5,7 @@ Caveat: I do not know whether this is the "optimal" way to do this.  I was in a 
 (I used the "Alternate Authorization Mode"  although the Standard Authorization mode using the GAE (Google App Engine) service may work too.)
 
 1. Install normally as per the [[Installation]] page
-1. In the computer with the web browser, create an OAuth2 application and credentials.
-    These steps are similar to those described in the "Alternate Authorization Mode" section in [[Authorization]].  The following steps are what I did, based on my notes.  When I tried to retrace them, I got a message, which is either new or I did not notice it the first time, pointing me to Google's new [Cloud Console](https://cloud.google.com/console).   I did not use that, but I assume the steps will be similar.
+1. In the computer with the web browser, create an OAuth2 application and credentials. These steps are similar to those described in the "Alternate Authorization Mode" section in [[Authorization]]. The following steps are what I did, based on my notes:
     1. Sign in to your Google account and create a project: https://console.cloud.google.com/
     1. Click "API Manager" then "Library" in the left-hand pane (will take you to https://console.cloud.google.com/apis/library). Click on "Drive API", then "ENABLE API".
     1. Click "Credentials" in the left hand pane, then click on the button "Create Credentials"
