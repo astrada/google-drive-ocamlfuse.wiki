@@ -2,7 +2,7 @@ Here you can find instructions on how to install `google-drive-ocamlfuse`. You c
 
 ## PPA repository
 
-I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 14.04, 16.04, and 16.10 (i386, amd64, and armhf). To install the software using this method, run the following commands:
+I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 14.04, 16.04, 17.04, and 17.10 (i386, amd64, armhf, and arm64). To install the software using this method, run the following commands:
 
     sudo add-apt-repository ppa:alessandro-strada/ppa
     sudo apt-get update
@@ -62,3 +62,15 @@ Contributed by [ngr](https://github.com/ngr).
     opam install depext
     opam depext google-drive-ocamlfuse
     opam install google-drive-ocamlfuse
+
+### Installing with OPAM on macOs
+
+If you have problem installing on macOS, with an error like this:
+
+    [ERROR] The compilation of conf-gmp-powm-sec failed at "sh -exc cc -c $CFLAGS -I/usr/local/include test.c".
+
+You should install gmp this way (before retrying installing google-drive-ocamlfuse):
+
+    env CFLAGS="-I/opt/local/include/" opam install conf-gmp-powm-sec.1
+
+See issue [#357](https://github.com/astrada/google-drive-ocamlfuse/issues/357).
