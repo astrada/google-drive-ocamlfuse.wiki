@@ -8,3 +8,4 @@ Welcome to the google-drive-ocamlfuse wiki!
 * [[Troubleshooting]]
 * [[Headless Usage & Authorization]]
 * [[Automounting]]
+* [[Team Drives]]
