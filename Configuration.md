@@ -205,6 +205,10 @@ Path of the directory containing log files (if blank uses the default):
 
     root_folder=
 
+[Since 0.6.23] Specifies the Team Drive id, if you want to mount a [[Team Drive|Team Drives]]:
+
+    team_drive_id=
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
