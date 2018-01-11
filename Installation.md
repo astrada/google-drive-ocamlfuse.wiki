@@ -22,6 +22,20 @@ This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/g
 
     yaourt -S google-drive-ocamlfuse
 
+## Debian Stretch
+
+    apt install software-properties-common dirmngr
+    add-apt-repository ppa:alessandro-strada/ppa
+    nano /etc/apt/sources.list.d/alessandro-strada-ubuntu-ppa-bionic.list
+
+edit the file so it looks like this
+    deb http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu **xenial **main
+    deb-src http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu **xenial **main
+
+    apt-key adv --keyserver keyserver.ubuntu.com --recv-keys AD5F235DF639B041
+    apt update
+    apt install google-drive-ocamlfuse
+
 ## Installing from source
 
 If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager). If you are on a Debian Jessie, check out these instructions (contributed by Martin Gallant): [[How to install from source on Debian Jessie]].
