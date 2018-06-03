@@ -78,7 +78,7 @@ Fusion table export format (the only valid format is `desktop`):
 
 If `fusion_table_format=desktop`, specifies the icon of the desktop link (default is no icon):
 
-    fusion_table_format=
+    fusion_table_icon=
 
 Google Apps Script [[export format|Exportable-formats#valid-formats-for-google-apps-scripts]]:
 
