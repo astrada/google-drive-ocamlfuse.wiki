@@ -135,7 +135,7 @@ Specifies if large files should be read-only, to avoid accidental uploads of ver
 
     large_file_read_only=false
 
-Specifies whether to upload files in a concurrent thread:
+[Removed in 0.7.0] Specifies whether to upload files in a concurrent thread:
 
     async_upload=true
 
