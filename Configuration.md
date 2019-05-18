@@ -229,6 +229,10 @@ Path of the directory containing log files (if blank uses the default):
 
     write_buffers=false
 
+[Since 0.7.4] Disable trash bin access:
+
+    disable_trash=false
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
