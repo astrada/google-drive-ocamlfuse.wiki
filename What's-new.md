@@ -1,3 +1,8 @@
+0.7.4
+=====
+
+This version introduces a new config option (`disable_trash`), that can be set to `true`, if you don't want to fetch the trash bin content in `.Trash`.
+
 0.7.1
 =====
 
