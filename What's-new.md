@@ -1,3 +1,8 @@
+0.7.5
+=====
+
+This version introduces a new command line option (`-docsmode`), that can be can be used to quickly set Google Docs config options. See [[Usage]].
+
 0.7.4
 =====
 
