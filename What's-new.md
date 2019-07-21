@@ -1,7 +1,7 @@
 0.7.8
 =====
 
-This version introduces a new config option (`autodetect_mime`). If this option is set to `true`, the content type/MIME of uploaded resources is left blank, so Google Drive can detect it. If `false` the old behavior is used.
+This version introduces a new config option (`autodetect_mime`). If this option is set to `true` (the default value), the content type/MIME of uploaded resources is left blank, so Google Drive can detect it. If `false` the old behavior is used.
 
 0.7.5
 =====
