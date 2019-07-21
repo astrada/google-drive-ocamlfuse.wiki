@@ -233,6 +233,10 @@ Path of the directory containing log files (if blank uses the default):
 
     disable_trash=false
 
+[Since 0.7.8] Let Google Drive autodetect MIME types:
+
+    autodetect_mime=true
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
