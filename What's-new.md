@@ -1,3 +1,8 @@
+0.7.9
+=====
+
+This version introduces a new config option (`mv_keep_target`). If this option is set to `true`, `mv` will keep the history (and metadata) of the target file. If `false` (the default value) the target will be removed before renaming/moving.
+
 0.7.8
 =====
 
