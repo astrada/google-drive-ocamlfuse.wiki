@@ -237,6 +237,10 @@ Path of the directory containing log files (if blank uses the default):
 
     autodetect_mime=true
 
+[Since 0.7.9] Keep target history/metadata when moving/renaming files:
+
+    mv_keep_target=false
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
