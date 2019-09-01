@@ -241,6 +241,14 @@ Path of the directory containing log files (if blank uses the default):
 
     mv_keep_target=false
 
+[Since 0.7.10] Enable async upload queue:
+
+    async_upload_threads=false
+
+[Since 0.7.10] Logs buffer contents for reads/writes (for debug purposes):
+
+    debug_buffers=false
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit.
