@@ -1,3 +1,8 @@
+0.7.10
+======
+
+This version introduces an *experimental* config option (`async_upload_queue`) to enable async uploads, implemented using an upload queue. `async_upload_threads` specifies the size of the thread pool dedicated to async uploading.
+
 0.7.9
 =====
 
