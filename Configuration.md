@@ -243,7 +243,11 @@ Path of the directory containing log files (if blank uses the default):
 
 [Since 0.7.10] Enable async upload queue:
 
-    async_upload_threads=false
+    async_upload_queue=false
+
+[Since 0.7.10] Size of the async upload thread pool (how many concurrent uploads can start):
+
+    async_upload_threads=10
 
 [Since 0.7.10] Logs buffer contents for reads/writes (for debug purposes):
 
