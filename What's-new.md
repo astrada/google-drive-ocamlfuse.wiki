@@ -1,3 +1,8 @@
+0.7.11
+======
+
+This version introduces [service account support](https://github.com/astrada/google-drive-ocamlfuse/wiki/Service-Accounts).
+
 0.7.10
 ======
 
