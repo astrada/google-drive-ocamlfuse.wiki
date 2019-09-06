@@ -56,3 +56,7 @@ Run `google-drive-ocamlfuse -help` to get all the command options available. To 
   * `apps_script_format=desktop`
 * `off`: sets
   * `download_docs=false`
+
+(Since 0.7.11)
+* `-serviceaccountpath`: this option can be used to specify the path of the JSON file containing the credentials of a service account
+* `-serviceaccountuser`: this option can be used to specify the email of a G Suite user to impersonate (with the service account specified by the `-serviceaccountpath` option)
