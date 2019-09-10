@@ -63,6 +63,6 @@ Run `google-drive-ocamlfuse -help` to get all the command options available. To 
 * `-serviceaccountuser`: This option can be used to specify the email of a G Suite user to impersonate (with the service account specified by the `-serviceaccountpath` option)
 
 #### Since 0.7.12
-* `-log_to`: Specifies where the logs are going to be written. It can be `stdout`, `stderr`, or an absolute path of a log file
+* `-log_to`: Specifies where the logs are going to be written. It can be `stdout`, `stderr`, or an absolute path
 * `-scope`: Specifies a custom Drive API [scope](https://developers.google.com/drive/api/v3/about-auth#OAuth2Authorizing)
 * `-redirect_uri`: Specifies a custom `redirect_uri` for the OAuth2 [flow](https://developers.google.com/identity/protocols/OAuth2InstalledApp#step-2-send-a-request-to-googles-oauth-20-server)
