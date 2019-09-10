@@ -1,3 +1,8 @@
+0.7.12
+======
+
+This version introduces this new config options: `log_to`, `scope`, and `redirect_uri` and corresponding command line options.
+
 0.7.11
 ======
 
