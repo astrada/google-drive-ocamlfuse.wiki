@@ -261,7 +261,7 @@ Path of the directory containing log files (if blank uses the default):
 
     service_account_user_to_impersonate
 
-[Since 0.7.12] Specifies where the logs are going to be written. It can be `stdout`, `stderr`, an absolute path of a log file, or `` to keep the standard logging behavior:
+[Since 0.7.12] Specifies where the logs are going to be written. It can be `stdout`, `stderr`, an absolute path, or blank to keep the standard logging behavior:
 
     log_to=
 
