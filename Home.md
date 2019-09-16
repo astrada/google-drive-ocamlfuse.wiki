@@ -10,3 +10,4 @@ Welcome to the google-drive-ocamlfuse wiki!
 * [[Automounting]]
 * [[Team Drives]]
 * [[Service Accounts]]
+* [[OAuth2 for Devices]]
