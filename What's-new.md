@@ -1,3 +1,8 @@
+0.7.13
+======
+
+This version introduces [OAuth2 for devices](https://github.com/astrada/google-drive-ocamlfuse/wiki/OAuth2-for-Devices) authorization flow for headless devices.
+
 0.7.12
 ======
 
