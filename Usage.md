@@ -66,3 +66,6 @@ Run `google-drive-ocamlfuse -help` to get all the command options available. To 
 * `-log_to`: Specifies where the logs are going to be written. It can be `stdout`, `stderr`, or an absolute path
 * `-scope`: Specifies a custom Drive API [scope](https://developers.google.com/drive/api/v3/about-auth#OAuth2Authorizing)
 * `-redirect_uri`: Specifies a custom `redirect_uri` for the OAuth2 [flow](https://developers.google.com/identity/protocols/OAuth2InstalledApp#step-2-send-a-request-to-googles-oauth-20-server)
+
+#### Since 0.7.13
+* `-device`: Use [OAuth2 for Devices](https://github.com/astrada/google-drive-ocamlfuse/wiki/OAuth2-for-Devices) authorization flow
