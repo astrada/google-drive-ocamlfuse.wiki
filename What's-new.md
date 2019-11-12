@@ -1,3 +1,7 @@
+0.7.14
+======
+This version introduces a new config option: `desktop_entry_as_html`. If set to `true`, instead of creating `.desktop` link files, it produces `.html` files with redirect to the Google Documents.
+
 0.7.13
 ======
 
