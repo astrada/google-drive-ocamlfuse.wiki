@@ -57,3 +57,18 @@ I then ran the same command above, with the addition of the -debug parameter, an
 		Failure("OAuth2 error: invalid_grant (HTTP response code: 400)")
 
 This is where I got stuck but Alessandro helped me right away.  The problem was that my verification code had expired. I don't know what the timeout period is, but I just went back to the google page mentioned above, clicked on "Reset client secret…", which gave me a new secret id and secret, re-ran the auth page to get a new verification code, pasted  the new values into the `config` file, and then it worked like a charm. 
+
+Simple another way
+---------------
+1. make a dummy script to just output the autohize URL, named xdg-open, firefox, ...
+```
+$ echo '#!/bin/sh\necho $* > /dev/stderr' > xdg-open
+$ chmod 755 xdg-open
+```
+2. call google-drive-ocamlfuse with the path in the above dummy script
+```
+$ env PATH=`pwd`:$PATH google-drive-ocamlfuse
+https://accounts.google.com/signin/oauth/consent?....
+```
+3. access the output URL with your browser and authorize it
+4. then the command will output "Access token retrieved correctly.", it works
