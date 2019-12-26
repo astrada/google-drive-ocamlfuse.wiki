@@ -72,3 +72,5 @@ https://accounts.google.com/signin/oauth/consent?....
 ```
 3. access the output URL with your browser and authorize it
 4. then the command will output "Access token retrieved correctly.", it works
+
+reference: http://moguno.hatenablog.jp/entry/2016/03/24/010502 (Japanese)
