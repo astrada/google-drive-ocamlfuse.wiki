@@ -89,4 +89,4 @@ done
 
 2)  Make the script executable either through the CLI or a file manager which allows you to change permissions.
 
-3)  Used AutoStart/Startup Applications to start the script after login.
+3)  Use AutoStart/Startup Applications to start the script after login.
