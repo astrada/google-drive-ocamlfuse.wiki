@@ -277,6 +277,10 @@ Path of the directory containing log files (if blank uses the default):
 
     desktop_entry_as_html=false
 
+[Since 0.7.18] Specifies the maximum number of entries (files) of the async upload queue. `0` (default) means unlimited:
+
+    async_upload_queue_max_length=0
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit. If `desktop_entry_as_html=true` instead of `.desktop` files you will get `.html` files.
