@@ -62,7 +62,7 @@ Simple another way
 ---------------
 1. make a dummy script to just output the autohize URL, named xdg-open, firefox, ...
 ```
-$ echo '#!/bin/sh\necho $* > /dev/stderr' > xdg-open
+$ echo "#!/bin/sh\necho $* > /dev/stderr" > xdg-open
 $ chmod 755 xdg-open
 ```
 2. call google-drive-ocamlfuse with the path in the above dummy script
