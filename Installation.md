@@ -16,6 +16,10 @@ This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/g
     sudo apt-get update
     sudo apt-get install google-drive-ocamlfuse
 
+## Docker
+
+There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-ocamlfuse) maintained by [maltokyo](https://github.com/maltokyo).
+
 ## Archlinux
 
 `google-drive-ocamlfuse` is available in the [AUR](https://aur.archlinux.org/packages/google-drive-ocamlfuse/) (thanks to [mlq](http://pwmt.org/) for uploading the package). To install it, run:
