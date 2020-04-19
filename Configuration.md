@@ -281,6 +281,10 @@ Path of the directory containing log files (if blank uses the default):
 
     async_upload_queue_max_length=0
 
+[Since 0.7.21] Specifies whether to fetch folder data in a background thread:
+
+    background_folder_fetching=false
+
 ### Document export formats
 
 `desktop` format creates a shortcut to the document that will be opened in the web browser for edit. If `desktop_entry_as_html=true` instead of `.desktop` files you will get `.html` files.
