@@ -56,17 +56,17 @@ WantedBy=multi-user.target
 ```
 
 2. To mount drive:
-
+```
     sudo systemctl start google-drive-ocamlfuse.service
-
+```
 3. To unmount drive:
-
+```
     sudo systemctl stop google-drive-ocamlfuse.service
-
+```
 4. To automount on boot:
-
+```
     sudo systemctl enable google-drive-ocamlfuse.service
-
+```
 ## Mount using pam_mount
 
 First go through the authorization process. Install the package `libpam-mount` or its equivalent. Edit the file `/etc/security/pam_mount.conf.xml` and uncomment the following line (as root):
