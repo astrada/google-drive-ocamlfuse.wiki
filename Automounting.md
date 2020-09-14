@@ -5,7 +5,7 @@ There is a way to automount the filesystem at boot, although it's not very strai
 ```bash
 #!/bin/bash
 
-su $USERNAME -l -c "google-drive-ocamlfuse -label $1 $*"
+su $USERNAME -l -c "/etc/systemd/system/google-drive-ocamlfuse -label $1 $*"
 exit 0
 ```
 
