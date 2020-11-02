@@ -8,6 +8,10 @@ I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive
     sudo apt-get update
     sudo apt-get install google-drive-ocamlfuse
 
+## PPAs down
+
+As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found error. As a workaround, get the .DEB file for your system, and install via `apt install ./deb-file.deb` at https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa/+packages. You may need to also run `apt install fuse`, or download the latest version of libc6 here: https://pkgs.org/download/libc6
+
 ## PPA repository (beta versions)
 
 This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/google-drive-ocamlfuse-beta) hosts versions from [beta branch](https://github.com/astrada/google-drive-ocamlfuse/tree/beta). These are experimental versions, to test new functionalities. If you want to install them, run the following commands:
@@ -15,8 +19,6 @@ This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/g
     sudo add-apt-repository ppa:alessandro-strada/google-drive-ocamlfuse-beta
     sudo apt-get update
     sudo apt-get install google-drive-ocamlfuse
-
-NOTE: As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found error. You can download the .DEB file for your system at https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa/+packages -- download with `wget`, install with `sudo apt-get install ./deb-file-here.deb`.
 
 ## Docker
 
