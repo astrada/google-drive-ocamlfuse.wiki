@@ -10,8 +10,7 @@ I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive
 
 ## PPAs down
 
-As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found error. As a workaround, get the .DEB file for your system, and install via `apt install ./deb-file.deb` at https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa/+packages. You may need to also run `apt install fuse`, or download the latest version of libc6 here: https://pkgs.org/download/libc6, as well as its dependencies: https://pkgs.org/download/libgcc-s1, https://pkgs.org/download/libcrypt1, https://pkgs.org/download/libnss-nis, https://pkgs.org/download/libnss-nisplus, https://debian.pkgs.org/sid/debian-main-amd64/gcc-10-base_10.2.0-16_amd64.deb.html
-
+As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found error. As a workaround, get the .DEB file for your system, and install via `apt install ./deb-file.deb` at https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa/+packages. You may need to also run `apt install fuse`.
 ## PPA repository (beta versions)
 
 This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/google-drive-ocamlfuse-beta) hosts versions from [beta branch](https://github.com/astrada/google-drive-ocamlfuse/tree/beta). These are experimental versions, to test new functionalities. If you want to install them, run the following commands:
