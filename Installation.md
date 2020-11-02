@@ -16,6 +16,8 @@ This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/g
     sudo apt-get update
     sudo apt-get install google-drive-ocamlfuse
 
+NOTE: As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found error. You can download the .DEB file for your system at https://launchpad.net/~alessandro-strada/+archive/ubuntu/ppa/+packages -- download with `wget`, install with `sudo apt-get install ./deb-file-here.deb`.
+
 ## Docker
 
 There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-ocamlfuse) maintained by [maltokyo](https://github.com/maltokyo).
