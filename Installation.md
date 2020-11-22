@@ -131,3 +131,6 @@ Installing with OPAM on Gentoo can be achieved, but there are issues. Give this 
     export OPAM_USER_PATH_RO=/rw/usrlocal:/root            #Allow install as root
     opam init
     opam install google-drive-ocamlfuse
+    opam install google-drive-ocamlfuse  --destdir /usr/local/
+    opam uninstall google-drive-ocamlfuse/
+
