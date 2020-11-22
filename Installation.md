@@ -123,14 +123,14 @@ Installing OPAM on Debian/Raspbian can be a little difficult, because the defaul
 
 Installing with OPAM on Gentoo can be achieved, but there are issues. Give this a try:
 
-emerge sys-fs/fuse:2                                   #Currently no support for fuse-3
-emerge dev-db/sqlite:3      
-echo -e 'dev-ml/* ~amd64\t\t\t#Needed to install google-drive-ocamlfuse\n' >> /etc/portage/package.accept_keywords
-emerge  dev-ml/opam
-emerge --unmerge ocamlbuild                            #Prevent installation error
-export OPAM_USER_PATH_RO=/rw/usrlocal:/root            #Allow install as root
-opam init
-opam install google-drive-ocamlfuse
+`emerge sys-fs/fuse:2                                   #Currently no support for fuse-3`
+`emerge dev-db/sqlite:3      `
+`echo -e 'dev-ml/* ~amd64\t\t\t#Needed to install google-drive-ocamlfuse\n' >> /etc/portage/package.accept_keywords`
+`emerge  dev-ml/opam`
+`emerge --unmerge ocamlbuild                            #Prevent installation error`
+`export OPAM_USER_PATH_RO=/rw/usrlocal:/root            #Allow install as root`
+`opam init`
+`opam install google-drive-ocamlfuse`
 
 
     
