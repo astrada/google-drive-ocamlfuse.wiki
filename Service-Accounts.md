@@ -3,3 +3,6 @@ A [service account](https://cloud.google.com/iam/docs/understanding-service-acco
     google-drive-ocamlfuse -serviceaccountpath /path/to/json -serviceaccountuser user@example.com /path/to/mountpoint
 
 If you don't have a G Suite domain, you can still use a service account but you can't specify an user to impersonate. The service account has its own Drive instance, but you can share files/folders/drives between your regular user and the service account.
+
+If you get `userRateLimitExceeded` errors, check this quota: `Queries per 100 seconds per user` in [cloud console](
+https://console.cloud.google.com/apis/api/drive.googleapis.com/quotas). The default is 100 and it's too low. You can raise it to 10,000.
