@@ -2,7 +2,7 @@ Here you can find instructions on how to install `google-drive-ocamlfuse`. You c
 
 ## PPA repository
 
-I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded  .deb packages for Ubuntu 14.04, 16.04, 17.04, and 17.10 (i386, amd64, armhf, and arm64). To install the software using this method, run the following commands:
+I've set up a [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ppa) where I've uploaded .deb packages for Ubuntu. To install the software using this method, run the following commands:
 
     sudo add-apt-repository ppa:alessandro-strada/ppa
     sudo apt-get update
@@ -17,6 +17,7 @@ As of 2 November 2020, the PPAs seem to be offline, returning a 404 Not Found er
 - https://launchpad.net/~alessandro-strada/+archive/ubuntu/google-drive-ocamlfuse-beta/+packages for the beta versions.
 
 (If `apt` throws errors related to `libc6`, try changing the version of `google-drive-ocamlfuse` downloaded.)
+
 ## PPA repository (beta versions)
 
 This [PPA repository](https://launchpad.net/~alessandro-strada/+archive/ubuntu/google-drive-ocamlfuse-beta) hosts versions from [beta branch](https://github.com/astrada/google-drive-ocamlfuse/tree/beta). These are experimental versions, to test new functionalities. If you want to install them, run the following commands:
