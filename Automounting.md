@@ -36,6 +36,37 @@ If you have another account you can mount it specifying the label after the `#` 
 
     gdfuse#account2  /home/$USERNAME/gdrive2     fuse    uid=1000,gid=1000,_netdev     0       0
 
+# Mount using fstab with no password required
+
+The following is a variation of the above.
+
+As Linux shell scripts can't be set the SUID flag, while normal application can, a small C program can be written to a) determine the current username, b) become root, c) switch back to the current user and mount the filesystem.
+
+Attached is the C source code: [google-drive-ocamlfuse-mounter.txt](https://github.com/astrada/google-drive-ocamlfuse/files/8602705/google-drive-ocamlfuse-mounter.txt).
+After renaming .txt to .c, compile and install with:
+```
+$ gcc google-drive-ocamlfuse-mounter.c
+$ sudo mv a.out /usr/bin/google-drive-ocamlfuse-mounter
+$ sudo chown root:root /usr/bin/google-drive-ocamlfuse-mounter
+$ sudo chmod 4755 /usr/bin/google-drive-ocamlfuse-mounter
+```
+
+Then create a mount directory with rw permissions for a specific user only:
+```
+$ sudo mkdir /mnt/google-drive-tony
+$ sudo chown tony:tony /mnt/google-drive-tony
+$ sudo chmod 0700 /mnt/google-drive-tony
+```
+
+Then edit /etc/fstab and add:
+```
+/usr/bin/google-drive-ocamlfuse-mounter#default  /mnt/google-drive-tony  fuse    uid=1000,gid=1000,user,_netdev,comment=x-gvfs-show  0       0
+```
+Fix the `uid` and `gid` parameters according to yours.
+The `comment=x-gvfs-show` option is there so Thunar (the default file manager in Xfce) can list this fstab entry, and mount / unmount it too.
+
+There shouldn't be any security issue with such a configuration, as users can only mount directories where they have filesystem permissions (so you could as well have another /etc/fstab entry pointing to /mnt/google-drive-john with proper permissions, etc.).
+
 # Mount using systemd
 
 ## User Unit
