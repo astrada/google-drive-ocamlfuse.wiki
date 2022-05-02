@@ -40,7 +40,7 @@ If you have another account you can mount it specifying the label after the `#` 
 
 The following is a variation of the above.
 
-As Linux shell scripts can't be set the SUID flag, while normal application can, a small C program can be written to a) determine the current username, b) become root, c) switch back to the current user and mount the filesystem.
+As Linux shell scripts can't be set the SUID flag, while normal application can, a small C program can be written to a) determine the current username, b) become root, c) switch to the current user and mount the filesystem.
 
 Attached is the C source code: [google-drive-ocamlfuse-mounter.txt](https://github.com/astrada/google-drive-ocamlfuse/files/8602705/google-drive-ocamlfuse-mounter.txt).
 After renaming .txt to .c, compile and install with:
