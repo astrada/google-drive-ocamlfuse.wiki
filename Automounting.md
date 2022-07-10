@@ -87,7 +87,7 @@ Restart=always
 Type=forking
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
 
