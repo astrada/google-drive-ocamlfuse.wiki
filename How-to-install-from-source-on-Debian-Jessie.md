@@ -32,3 +32,7 @@ Get the packages installed. I used the default on all installer prompts:
     opam depext google-drive-ocamlfuse
     opam install google-drive-ocamlfuse
     . /home/*user*/.opam/opam-init/init.sh > /dev/null 2> /dev/null || true
+
+Have fun!
+
+    google-drive-ocamlfuse ~/your/mount/point/here
