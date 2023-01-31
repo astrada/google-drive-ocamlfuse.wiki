@@ -71,11 +71,6 @@ If you are using a different distribution or you want to build the package from 
 
         opam update
 
-1. Install the external dependencies:
-
-        opam install depext
-        opam depext google-drive-ocamlfuse
-
 1. Install `google-drive-ocamlfuse`
 
         opam install google-drive-ocamlfuse
