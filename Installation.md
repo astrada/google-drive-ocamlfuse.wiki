@@ -130,3 +130,26 @@ Installing with OPAM on Gentoo can be achieved, but there are issues. Give this 
     opam install google-drive-ocamlfuse  --destdir /usr/local/
     opam uninstall google-drive-ocamlfuse/
 
+### Installing with OPAM on Nobara Linux
+
+Tested on version 38, KDE edition. This may also work in Fedora Workstation.
+
+1. As root, install OPAM and google-drive-ocamlfuse dependencies:
+
+        sudo dnf install opam fuse-devel gmp-devel libcurl-devel sqlite-devel
+
+2. Initialise OPAM on your own user profile:
+
+        opam init
+
+You may be asked questions during initialisation, and will have to interact to continue.
+
+3. Install google-drive-ocamlfuse through opam
+
+        opam install google-drive-ocamlfuse
+
+4. Evaluate your environment to add your new install to your `$PATH`
+
+        eval $(opam env)
+
+You will now be able to run `google-drive-ocamlfuse`.
