@@ -1,1 +1,0 @@
-DISPLAY= /opt/google/chrome-remote-desktop/start-host --code="4/0AX4XfWh6y-0D9ZdF_h_Nd8fyLIbcjdpDX3e0TtTwmf79BJ5CoMReME4HHAReVTG8mkQ4tA" --redirect-url="https://remotedesktop.google.com/_/oauthredirect" --name=$(hostname)
