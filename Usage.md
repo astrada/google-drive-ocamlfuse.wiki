@@ -4,9 +4,8 @@ First, you must [set up OAuth
 1. [Activate](https://cloud.google.com/service-usage/docs/enable-disable) the
    `Google Drive API`.
 1. Create an OAuth client ID.
-1. Choose `Web Application` as `Application type`.
+1. Choose `Desktop` as `Application type`.
 1. Set the `Name` to anything you like.
-1. Add `http://localhost` to the `Authorized redirect URIs`.
 
 This way you will get a `Client ID` and `Client secret` that you can use to
 access your Drive. To authorize `google-drive-ocamlfuse`, pass the client ID

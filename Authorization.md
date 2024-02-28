@@ -18,9 +18,8 @@ that it has retrieved the tokens from Google.
 
 You can create OAuth2 credentials from the Google Cloud Console.
 [Here](https://support.google.com/cloud/answer/6158849?hl=en) you can find how
-to set up OAuth2. When creating a new client ID, you must select `Web
-application` as `Application type`, and add `http://localhost` to the
-`Authorized redirect URIs`. You must also [activate the Google Drive
+to set up OAuth2. When creating a new client ID, you must select `Desktop` as
+`Application type`. You must also [activate the Google Drive
 API](https://cloud.google.com/service-usage/docs/enable-disable).
 
 ### Revoking access
