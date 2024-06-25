@@ -22,7 +22,7 @@ to set up OAuth2. When creating a new client ID, you must select `Desktop` as
 `Application type`. You must also [activate the Google Drive
 API](https://cloud.google.com/service-usage/docs/enable-disable). You also need
 to set the Publishing status to "In Production" or you will have to re-download
-the token every 7 days (#872).
+the token every 7 days ([#872](../../issues/872)).
 
 ### Revoking access
 
