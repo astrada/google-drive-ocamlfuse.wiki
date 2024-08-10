@@ -40,7 +40,7 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 
 1. Run `sudo apt install software-properties-common dirmngr`
 
-2. As root, create the file `/etc/apt/sources.list.d/alessandro-strada-ubuntu-ppa-bionic.list` and write the following lines:
+2. As root, create the file `/etc/apt/sources.list.d/alessandro-strada-ubuntu-ppa-jammy.list` and write the following lines:
 
     `deb http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu jammy main`  
     `deb-src http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu jammy main`  
