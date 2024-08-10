@@ -36,21 +36,26 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 
     yaourt -S google-drive-ocamlfuse
 
-## Debian Stretch
+## Debian Bookworm
 
 1. Run `sudo apt install software-properties-common dirmngr`
 
 2. As root, create the file `/etc/apt/sources.list.d/alessandro-strada-ubuntu-ppa-bionic.list` and write the following lines:
 
-    `deb http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu xenial main`  
-    `deb-src http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu xenial main`  
+    `deb http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu jammy main`  
+    `deb-src http://ppa.launchpad.net/alessandro-strada/ppa/ubuntu jammy main`  
 
-3. Then you need to add the key otherwise the command **apt update** will not take the new sourcelist into account
+3. Then you need to add the key otherwise the command **apt update** will not take the new sourcelist into account.
 
-    `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys AD5F235DF639B041`  
+    Go to Ubuntu's OpenPGP keyserver: https://keyserver.ubuntu.com/
 
-    If you get a message like this: `gpg: keyserver receive failed: Server indicated a failure` Then do:
-    `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys AD5F235DF639B041`
+    Search for this public key: AD5F235DF639B041
+
+    Click on the link to download the ASC file.
+
+    As root, copy the ASC file into /etc/apt/trusted.gpg.d/
+
+    `sudo cp ~/Downloads/9ea4d6fca5d37a5d1ca9c09aad5f235df639b041.asc /etc/apt/trusted.gpg.d/`  
 
 4. Run `sudo apt update`
 5. Run `sudo apt install google-drive-ocamlfuse`
