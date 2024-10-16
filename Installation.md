@@ -158,3 +158,41 @@ You may be asked questions during initialisation, and will have to interact to c
         eval $(opam env)
 
 You will now be able to run `google-drive-ocamlfuse`.
+
+### Installing with Flakes on NixOS
+
+This repository provides a Flake that builds from source using opam-nix
+
+1. Modify your configuration.nix to enable Flakes
+
+```
+{
+  
+  ...
+
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
+
+  environment.systemPackages = with pkgs; [
+
+    ...
+
+    git
+  ];
+}
+```
+2. Rebuild (`nixos-rebuild switch`)
+3. Add this flake to your system packages
+```
+{
+  environment.systemPackages = with pkgs; [
+
+    ...
+
+    (builtins.getFlake "github:astrada/google-drive-ocamlfuse").packages.x86_64-linux.default
+  ];
+}
+```
+4. Rebuild again
