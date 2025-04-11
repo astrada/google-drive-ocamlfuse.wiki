@@ -66,6 +66,8 @@ If you are using a different distribution or you want to build the package from 
 
 ### Installing with OPAM
 
+This is a generic guide - for OS-specific instruction, see further below.
+
 1. Install `OPAM` (http://opam.ocaml.org/doc/Install.html)
 
 1. Start OPAM
@@ -80,23 +82,7 @@ If you are using a different distribution or you want to build the package from 
 
         opam install google-drive-ocamlfuse
 
-### Installing with OPAM on AWS Linux
-
-Contributed by [ngr](https://github.com/ngr).
-
-    # Connect CentOS repository. It will work for Amazon-Linux.
-    sudo wget http://download.opensuse.org/repositories/home:ocaml/CentOS_7/home:ocaml.repo -P /etc/yum.repos.d/
-
-    # Install Ocaml and required dependencies.
-    sudo yum install opam ocaml gcc gcc-c++ m4 make ocamldoc ocaml-camlp4-devel ncurses-devel
-
-    opam init
-    opam update
-    opam install depext
-    opam depext google-drive-ocamlfuse
-    opam install google-drive-ocamlfuse
-
-### Installing with OPAM on macOs
+### Installing with OPAM on macOS
 
 If you have problem installing on macOS, with an error like this:
 
@@ -197,3 +183,19 @@ This repository provides a Flake that builds from source using opam-nix
 }
 ```
 4. Rebuild again
+
+### Installing with OPAM on AWS Linux
+
+Contributed by [ngr](https://github.com/ngr).
+
+    # Connect CentOS repository. It will work for Amazon-Linux.
+    sudo wget http://download.opensuse.org/repositories/home:ocaml/CentOS_7/home:ocaml.repo -P /etc/yum.repos.d/
+
+    # Install Ocaml and required dependencies.
+    sudo yum install opam ocaml gcc gcc-c++ m4 make ocamldoc ocaml-camlp4-devel ncurses-devel
+
+    opam init
+    opam update
+    opam install depext
+    opam depext google-drive-ocamlfuse
+    opam install google-drive-ocamlfuse
