@@ -62,7 +62,7 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 
 ## Gentoo
 
-_As of 2025-09-10_
+_As of 2025-09-10_:
 Unless you are on a testing (`~amd64`) branch, add the following packages to `/etc/portage/package.accept_keywords`:
 ```
 sys-fs/google-drive-ocamlfuse
