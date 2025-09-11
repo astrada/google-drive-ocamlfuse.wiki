@@ -60,6 +60,22 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 4. Run `sudo apt update`
 5. Run `sudo apt install google-drive-ocamlfuse`
 
+## Gentoo
+
+_As of 2025-09-10_
+Unless you are on a testing (`~amd64`) branch, add the following packages to `/etc/portage/package.accept_keywords`:
+```
+sys-fs/google-drive-ocamlfuse
+dev-ml/gapi-ocaml
+dev-ml/ocamlfuse
+dev-ml/ocaml-sqlite3
+dev-ml/tiny_httpd
+dev-ml/hmap
+dev-ml/iostream
+```
+
+After that, just run `emerge -av sys-fs/google-drive-ocamlfuse`
+
 ## Installing from source
 
 If you are using a different distribution or you want to build the package from source, you may want to use OPAM (an OCaml package manager). If you are on a Debian Jessie, check out these instructions (contributed by Martin Gallant): [[How to install from source on Debian Jessie]].
