@@ -159,7 +159,7 @@ Installing OPAM on Debian/Raspbian can be a little difficult, because the defaul
 
 ### Installing with OPAM on Fedora Linux
 
-Also works on Nobara Linux and Ultramarine Linux. Last tested on Fedora 42.
+Also works on Nobara Linux and Ultramarine Linux. Last tested on Fedora 43.
 
 1. As root, install OPAM and google-drive-ocamlfuse dependencies:
 
@@ -177,7 +177,7 @@ You may be asked questions during initialisation, and will have to interact to c
 
 4. Evaluate your environment to add your new install to your `$PATH`
 
-        eval (opam env --switch=default)
+        eval $(opam env --switch=default)
 
 You will now be able to run `google-drive-ocamlfuse`.
 
