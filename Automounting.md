@@ -153,7 +153,7 @@ Create a shell script `gdfuse` in `/usr/local/bin/` (as root) with the following
 
     #!/bin/bash
     
-    google-drive-ocamlfuse -label $1 $* &
+    google-drive-ocamlfuse -label $* 2>&1 >/dev/null &
 
 And make it executable:
 
