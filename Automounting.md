@@ -84,7 +84,7 @@ After=network.target
 ExecStart=google-drive-ocamlfuse -label {label} {mountpoint}
 ExecStop=fusermount -u {mountpoint}
 Restart=always
-Type=forking
+Type=exec
 
 [Install]
 WantedBy=default.target
@@ -121,7 +121,7 @@ Group={username}
 ExecStart=google-drive-ocamlfuse -label {label} {mountpoint}
 ExecStop=fusermount -u {mountpoint}
 Restart=always
-Type=forking
+Type=exec
 
 [Install]
 WantedBy=multi-user.target
