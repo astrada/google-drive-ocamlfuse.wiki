@@ -28,35 +28,35 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 
 ## Debian Trixie
 
-1. Run `sudo apt install software-properties-common dirmngr`
+1. Run `sudo apt install dirmngr`
 
-2. As root, create the file `/usr/share/keyrings/alessandro-strada-ubuntu-ppa-plucky.sources` and write the following lines:
+2. As root, create the file `/etc/apt/sources.list.d/alessandro-strada-ubuntu-ppa-plucky.sources` and write the following lines:
 
     `Types:      deb`  
     `URIs:       https://ppa.launchpadcontent.net/alessandro-strada/ppa/ubuntu`  
     `Suites:     plucky`  
     `Components: main`  
     `Enabled:    yes`  
-    `Signed-By:  /usr/share/keyrings/9ea4d6fca5d37a5d1ca9c09aad5f235df639b041.asc`  
+    `Signed-By:  /usr/share/keyrings/a7aff39895544c77c124bb46feac8456af83afeb.asc`  
   
     `Types:      deb-src`  
     `URIs:       https://ppa.launchpadcontent.net/alessandro-strada/ppa/ubuntu`  
     `Suites:     plucky`  
     `Components: main`  
     `Enabled:    yes`  
-    `Signed-By:  /usr/share/keyrings/9ea4d6fca5d37a5d1ca9c09aad5f235df639b041.asc`  
+    `Signed-By:  /usr/share/keyrings/a7aff39895544c77c124bb46feac8456af83afeb.asc`  
 
 3. Then you need to add the key otherwise the command **apt update** will not take the new sourcelist into account.
 
     Go to Ubuntu's OpenPGP keyserver: https://keyserver.ubuntu.com/
 
-    Search for this public key: AD5F235DF639B041
+    Search for this public key: A7AFF39895544C77C124BB46FEAC8456AF83AFEB
 
     Click on the link to download the ASC file.
 
     As root, copy the ASC file into /usr/share/keyrings/
 
-    `sudo cp ~/Downloads/9ea4d6fca5d37a5d1ca9c09aad5f235df639b041.asc /usr/share/keyrings/`  
+    `sudo cp ~/Downloads/a7aff39895544c77c124bb46feac8456af83afeb.asc /usr/share/keyrings/`  
 
 4. Run `sudo apt update`
 5. Run `sudo apt install google-drive-ocamlfuse`
@@ -74,13 +74,13 @@ There is Docker [image](https://hub.docker.com/r/maltokyo/docker-google-drive-oc
 
     Go to Ubuntu's OpenPGP keyserver: https://keyserver.ubuntu.com/
 
-    Search for this public key: AD5F235DF639B041
+    Search for this public key: A7AFF39895544C77C124BB46FEAC8456AF83AFEB
 
     Click on the link to download the ASC file.
 
     As root, copy the ASC file into /etc/apt/trusted.gpg.d/
 
-    `sudo cp ~/Downloads/9ea4d6fca5d37a5d1ca9c09aad5f235df639b041.asc /etc/apt/trusted.gpg.d/`  
+    `sudo cp ~/Downloads/a7aff39895544c77c124bb46feac8456af83afeb.asc /etc/apt/trusted.gpg.d/`  
 
 4. Run `sudo apt update`
 5. Run `sudo apt install google-drive-ocamlfuse`
